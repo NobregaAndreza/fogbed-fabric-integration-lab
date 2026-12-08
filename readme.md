@@ -80,6 +80,12 @@ Essa estratégia permite identificar separadamente problemas relacionados ao **F
 
 ---
 
+## Planejamento da pesquisa
+
+As [propostas de aplicações experimentais](docs/research/experimental-applications.md) registram cenários e hipóteses para futura validação da integração e discussão com o orientador do TCC.
+
+---
+
 ## 🧪 Experimentos
 
 ### ✅ Lab00 — Instalação e topologia básica `DONE`
